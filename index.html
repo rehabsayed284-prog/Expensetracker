@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="expensetracker.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Expense Tracker</h1>
+
+        <div class="balance">
+            <h3>Your Balance</h3>
+            <h2 id="balance">₹0</h2>
+        </div>
+
+        <form id="expense-form">
+            <input type="text" id="text" placeholder="Expense name" required>
+            <input type="number" id="amount" placeholder="Amount (use - for expense)" required>
+            <button>Add Expense</button>
+        </form>
+
+        <h3>History</h3>
+        <ul id="list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
